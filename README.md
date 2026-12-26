@@ -134,7 +134,13 @@ You can place the service unit file in your `~/.dotfiles` repository at `home/.c
 
 ### Installation
 
-To install `etcdotica`, you need the [Go](https://go.dev/) toolchain and the [just](https://github.com/casey/just) command runner configured on your system.
+To install `etcdotica` into your Go binary directory, run:
+
+```bash
+go install github.com/senotrusov/etcdotica@latest
+```
+
+For a system-wide installation from a checkout, use the [Go](https://go.dev/) toolchain and the [just](https://github.com/casey/just) command runner.
 
 1. Clone the repository:
 
